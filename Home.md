@@ -1,5 +1,11 @@
-Siin on meie veebi projekti viki
+## Tartu ülikool 2024 Veebiprojekt
 
-**Veebileht toob välja turismi kohtasi tartus**
+**Veebileht toob välja huvitavaid fakte tartu linnaosade kohta**
 
-On peamine veebileht kus kaarti peal valid linna osa ja siis pealehelt saad minna kõrval lehele kus on välja toodud huvitav informatisioon turismi kohta selles linnaosas
+
+
+Peamisel lehel on olemas kaart Tartu linnast, seal on väljatoodud kõik tartulinna osad.
+
+Vajutades linnaosade peale kaardil, viib see sind kõrvalehtedele kus on väljatoodud huvitavad faktid nende linnaosade kohta.
+
+Kõrval Lehel on väljatoodud info kindla linna osa kohta, huvitav fakt ja pilt sellest linna osast
